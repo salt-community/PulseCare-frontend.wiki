@@ -48,13 +48,17 @@ Färgsystemet används för att:
 - **Primära färger** /* Calm pastel blue - primary brand */
 
     --primary: #5FAED6;
+
     --primary-foreground: #FFFFFF;
+
     --primary-light: #CDE9F5;
+
     --primary-dark: #3B7FA3;
 
 - **Sekundära färger** /* Soft sage green - health/success */
 
     --secondary: #8FBFA8;
+
     --secondary-foreground: #1F3D2E;
 
 - **Neutrala färger**
