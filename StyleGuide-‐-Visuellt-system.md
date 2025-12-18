@@ -45,14 +45,56 @@ Färgsystemet används för att:
 
 ### Struktur (att fyllas i)
 
-- **Primära färger**
-  -  
-- **Sekundära färger**
-  -  
+- **Primära färger** /* Calm pastel blue - primary brand */
+    --primary: #5FAED6;
+    --primary-foreground: #FFFFFF;
+    --primary-light: #CDE9F5;
+    --primary-dark: #3B7FA3;
+
+- **Sekundära färger** /* Soft sage green - health/success */
+    --secondary: #8FBFA8;
+    --secondary-foreground: #1F3D2E;
+
 - **Neutrala färger**
   -  
-- **Semantiska färger** (success, warning, error, info)
-  -  
+- **Semantiska färger** (success, warning, error, info)  /* Warm coral - alerts/reminders */
+    --accent: #F2A08F;
+    --accent-foreground: #663026;
+
+    --muted: #EEF3F6;
+    --muted-foreground: #5F6F7A;
+
+    --destructive: #D9534F;
+    --destructive-foreground: #FFFFFF;
+
+    --border: #DCE6EE;
+    --input: #DCE6EE;
+    --ring: #5FAED6;
+
+- **Gradients** 
+    --gradient-primary: linear-gradient(
+    135deg,
+    #CDE9F5 0%,
+    #5FAED6 100%
+  );
+
+  --gradient-hero: linear-gradient(
+    180deg,
+    #F7FAFC 0%,
+    #EFF6FA 100%
+  );
+
+  --gradient-card: linear-gradient(
+    145deg,
+    #FFFFFF 0%,
+    #F7FAFC 100%
+  );
+
+- **Shadows**
+    --shadow-sm: 0 1px 2px 0 rgba(29, 42, 51, 0.04);
+    --shadow-md: 0 4px 12px -2px rgba(29, 42, 51, 0.08);
+    --shadow-lg: 0 12px 32px -4px rgba(29, 42, 51, 0.12);
+    --shadow-glow: 0 0 24px rgba(95, 174, 214, 0.25);
 
 ### Riktlinjer
 
