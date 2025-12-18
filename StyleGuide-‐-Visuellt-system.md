@@ -46,18 +46,21 @@ Färgsystemet används för att:
 ### Struktur (att fyllas i)
 
 - **Primära färger** /* Calm pastel blue - primary brand */
+
     --primary: #5FAED6;
     --primary-foreground: #FFFFFF;
     --primary-light: #CDE9F5;
     --primary-dark: #3B7FA3;
 
 - **Sekundära färger** /* Soft sage green - health/success */
+
     --secondary: #8FBFA8;
     --secondary-foreground: #1F3D2E;
 
 - **Neutrala färger**
   -  
 - **Semantiska färger** (success, warning, error, info)  /* Warm coral - alerts/reminders */
+
     --accent: #F2A08F;
     --accent-foreground: #663026;
 
@@ -72,6 +75,7 @@ Färgsystemet används för att:
     --ring: #5FAED6;
 
 - **Gradients** 
+
     --gradient-primary: linear-gradient(
     135deg,
     #CDE9F5 0%,
@@ -91,6 +95,7 @@ Färgsystemet används för att:
   );
 
 - **Shadows**
+
     --shadow-sm: 0 1px 2px 0 rgba(29, 42, 51, 0.04);
     --shadow-md: 0 4px 12px -2px rgba(29, 42, 51, 0.08);
     --shadow-lg: 0 12px 32px -4px rgba(29, 42, 51, 0.12);
