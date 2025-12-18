@@ -97,8 +97,11 @@ Färgsystemet används för att:
 - **Shadows**
 
     --shadow-sm: 0 1px 2px 0 rgba(29, 42, 51, 0.04);
+
     --shadow-md: 0 4px 12px -2px rgba(29, 42, 51, 0.08);
+
     --shadow-lg: 0 12px 32px -4px rgba(29, 42, 51, 0.12);
+
     --shadow-glow: 0 0 24px rgba(95, 174, 214, 0.25);
 
 ### Riktlinjer
